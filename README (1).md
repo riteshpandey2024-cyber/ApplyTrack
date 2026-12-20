@@ -265,4 +265,3 @@ The full list, with manual verification steps, is in `TESTING.md` section 8 and 
 
 - `TESTING.md`: testing methodology, test cases with results, bugs found and fixed, security review, and known limitations.
 - `CODE0_USAGE.md`: report on Code0 use as a development assistant. Some sections still contain placeholders for details the developer must supply.
-# ApplyTrack
